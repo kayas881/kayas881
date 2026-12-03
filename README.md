@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner-crest.svg" alt="Ayan Salmani Banner" width="100%" />
+</p>
+
 # Hey, I’m Ayan. Most people call me Kayas.
 
 I’ve wanted to give my computer a spoken instruction and watch it figure
