@@ -17,7 +17,25 @@ It can use Windows UI Automation, app-specific interfaces, image matching
 and OCR. The route depends on the action and the application. I’ve tried
 both local and remote model setups.
 
+## A question I tested and closed
+
+Working on the assistant left me with a narrower question. Can a voice
+assistant catch a spoken arithmetic mistake while there is still time to
+say so? I tested it in [CPI Research](https://github.com/kayas881/cpi-research)
+on 48 recordings from one speaker. Taking the recognizer’s processing
+time out of the replay raised timely number matches from 3 to 4 of 11.
+The design needed 7, so I closed it and published the negative result:
+the [technical report](https://github.com/kayas881/cpi-research/blob/v0.1.0/paper/report.pdf),
+[three datasets](https://huggingface.co/collections/kayas/causal-proactive-intervention-cpi)
+and [why I stopped](https://kayas-portfolio.vercel.app/?case=cpi-research).
+
 ## A few things you can dig into
+
+- **[ElevenLabs CLI](https://github.com/elevenlabs/cli/pull/237)**. While
+  using the tool I found that three `add` commands ignored `--dry-run`,
+  so a dry run of `agents add` created a real agent. I reported it and
+  opened a pull request with the fix and six integration tests. It is
+  open and nobody has reviewed it yet.
 
 - **[Saral Watch](https://github.com/kayas881/kayas-watch)** is a website
   monitor I work on at Saral Infosoft. One detail worth opening is the
@@ -34,9 +52,14 @@ both local and remote model setups.
 
 - **[Dental Lab Management](https://github.com/kayas881/Dental-system-management)**
   was a freelance project. I worked through the requirements with the
-  client and deployed the app on Vercel. A good way to understand it is
-  to follow one order: the technician needs a work slip, and the clinic
-  needs an invoice with prices.
+  client and deployed the app on Vercel. The lab has used it every day
+  since, and [a year of daily use](https://kayas-portfolio.vercel.app/?case=dental-lab)
+  found problems I had not planned for.
+
+- **[Race-OS](https://github.com/kayas881/Race-OS)** is a finance
+  workspace for freelancers, [live at raceos.me](https://raceos.me).
+  Transactions, client invoices and quarterly tax estimates sit in one
+  signed-in app.
 
 ## Things I’ve tried because I was curious
 
@@ -45,6 +68,10 @@ reason to learn what I could run on Kaggle. I adapted
 [WanGP for a T4 notebook](https://github.com/kayas881/Wangp-new-kaggle),
 including the dependency setup and where the checkpoints go when storage
 is tight. The generation software is [upstream Wan2GP](https://github.com/deepbeepmeep/Wan2GP).
+
+I also published [AgentRecover-500](https://huggingface.co/datasets/kayas/agent-recover-500),
+500 tool-calling conversations in which a call fails and the assistant
+has to recover.
 
 For my final-year diploma project, I worked on a
 [college assistant](https://github.com/kayas881/College-assistant-chatbot)
@@ -58,4 +85,6 @@ but the instruction is still ambiguous. If you’ve built something in
 that space, I’d enjoy comparing notes.
 
 [Portfolio](https://kayas-portfolio.vercel.app) ·
+[Hugging Face](https://huggingface.co/kayas) ·
+[Résumé](https://kayas-portfolio.vercel.app/Ayan-Salmani-Resume.pdf) ·
 [LinkedIn](https://www.linkedin.com/in/ayan-salmani-aa8a9a27b/)
