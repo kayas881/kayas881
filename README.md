@@ -17,17 +17,40 @@ It can use Windows UI Automation, app-specific interfaces, image matching
 and OCR. The route depends on the action and the application. I’ve tried
 both local and remote model setups.
 
-## A question I tested and closed
+## Two questions I tested
 
 Working on the assistant left me with a narrower question. Can a voice
 assistant catch a spoken arithmetic mistake while there is still time to
-say so? I tested it in [CPI Research](https://github.com/kayas881/cpi-research)
-on 48 recordings from one speaker. Taking the recognizer’s processing
-time out of the replay raised timely number matches from 3 to 4 of 11.
-The design needed 7, so I closed it and published the negative result:
-the [technical report](https://github.com/kayas881/cpi-research/blob/v0.1.0/paper/report.pdf),
+say so? I designed and directed [CPI Research](https://github.com/kayas881/cpi-research)
+to find out. A replay gives a streaming recognizer only the audio it
+would have heard at each moment. On 48 recordings from one speaker, a
+matching number arrived in time for 3 of 11 opportunities, and 4 with
+the recognizer’s processing time removed. The design needed 7, so the
+result ruled it out. The
+[technical report](https://github.com/kayas881/cpi-research/blob/v0.1.0/paper/report.pdf),
+the replay tools and
 [three datasets](https://huggingface.co/collections/kayas/causal-proactive-intervention-cpi)
-and [why I stopped](https://kayas-portfolio.vercel.app/?case=cpi-research).
+are published, and the
+[case study](https://kayas-portfolio.vercel.app/?case=cpi-research)
+covers what is still useful.
+
+That test depends on the transcript keeping the speaker’s mistake, which
+led to a second study,
+[Numerical ASR Fidelity](https://github.com/kayas881/numerical-asr-fidelity).
+Does a recognizer write the number that was said, or the number the sum
+makes correct? One recording of a wrong answer follows two different
+sums. On clean synthetic speech, Whisper, Qwen3-ASR and Canary-Qwen kept
+the spoken number in all 358 answers that could be located. No
+recognizer passed a counting control under noise, so the arithmetic test
+under noise was not run. You can
+[listen to the recordings](https://kayas-portfolio.vercel.app/?project=numerical-asr-fidelity),
+read the
+[technical report](https://github.com/kayas881/numerical-asr-fidelity/blob/v1.0.1/report/main.pdf)
+or use the
+[transcripts and audio](https://huggingface.co/collections/kayas/numerical-asr-fidelity).
+
+In both studies I set the question and made the decisions, and AI
+assistants wrote the code. Each report says who did what.
 
 ## A few things you can dig into
 
