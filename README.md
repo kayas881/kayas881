@@ -21,8 +21,8 @@ both local and remote model setups.
 
 Working on the assistant left me with a narrower question. Can a voice
 assistant catch a spoken arithmetic mistake while there is still time to
-say so? I designed and directed [CPI Research](https://github.com/kayas881/cpi-research)
-to find out. A replay gives a streaming recognizer only the audio it
+say so? I ran a small evaluation study,
+[CPI Research](https://github.com/kayas881/cpi-research), to find out. A replay gives a streaming recognizer only the audio it
 would have heard at each moment. On 48 recordings from one speaker, a
 matching number arrived in time for 3 of 11 opportunities, and 4 with
 the recognizer’s processing time removed. The design needed 7, so the
@@ -49,16 +49,21 @@ read the
 or use the
 [transcripts and audio](https://huggingface.co/collections/kayas/numerical-asr-fidelity).
 
-In both studies I set the question and made the decisions, and AI
-assistants wrote the code. Each report says who did what.
+Both are small evaluation studies of speech recognition, with
+AI-assisted implementation, design and drafting. I set the questions
+and made the go/no-go decisions, and for CPI I recorded the 48 test
+clips myself. The reports state who did what.
 
 ## A few things you can dig into
 
 - **[ElevenLabs CLI](https://github.com/elevenlabs/cli/pull/237)**. While
   using the tool I found that three `add` commands ignored `--dry-run`,
   so a dry run of `agents add` created a real agent. I reported it and
-  opened a pull request with the fix and six integration tests. It is
-  open and nobody has reviewed it yet.
+  opened [PR #237](https://github.com/elevenlabs/cli/pull/237) with the
+  fix and six integration tests ([issue #234](https://github.com/elevenlabs/cli/issues/234)).
+  It is open, awaiting maintainer review. I also reported a docs error,
+  [issue #235](https://github.com/elevenlabs/cli/issues/235), which the
+  maintainers fixed the same day.
 
 - **[Saral Watch](https://github.com/kayas881/kayas-watch)** is a website
   monitor I work on at Saral Infosoft. One detail worth opening is the
