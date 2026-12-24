@@ -4,6 +4,8 @@
 
 # Hey, I’m Ayan. Most people call me Kayas.
 
+Newest: [heardcheck](https://github.com/kayas881/heardcheck) finds what a voice agent remembers saying but the caller never heard.
+
 I’ve wanted to give my computer a spoken instruction and watch it figure
 out what to do for a long time. That’s how I ended up spending evenings
 working on a Windows assistant. Getting a model to return a tool call was
@@ -55,6 +57,8 @@ and made the go/no-go decisions, and for CPI I recorded the 48 test
 clips myself. The reports state who did what.
 
 ## A few things you can dig into
+
+- **[heardcheck](https://github.com/kayas881/heardcheck)** checks recorded voice-agent calls. When a caller interrupts, the agent has to guess how much of its reply was heard. This tool compares that guess with the recording. It began with a bug in LiveKit Agents: after a number, the agent remembered words that were never played. I [reported it](https://github.com/livekit/agents/issues/9466) and opened [PR #9467](https://github.com/livekit/agents/pull/9467) with a fix and tests, which is awaiting review. I used AI help for both.
 
 - **[ElevenLabs CLI](https://github.com/elevenlabs/cli/pull/237)**. While
   using the tool I found that three `add` commands ignored `--dry-run`,
