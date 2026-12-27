@@ -4,7 +4,7 @@
 
 # Hey, I’m Ayan. Most people call me Kayas.
 
-Newest: [heardcheck](https://github.com/kayas881/heardcheck) finds what a voice agent remembers saying but the caller never heard.
+Newest: [Speaking up in time](https://github.com/kayas881/speaking-up-in-time), a voice tutor that interrupts when a step in spoken maths is wrong. [Watch the video](https://kayas-portfolio.vercel.app/?project=speaking-up-in-time).
 
 I’ve wanted to give my computer a spoken instruction and watch it figure
 out what to do for a long time. That’s how I ended up spending evenings
@@ -19,7 +19,7 @@ It can use Windows UI Automation, app-specific interfaces, image matching
 and OCR. The route depends on the action and the application. I’ve tried
 both local and remote model setups.
 
-## Two questions I tested
+## Questions I tested
 
 Working on the assistant left me with a narrower question. Can a voice
 assistant catch a spoken arithmetic mistake while there is still time to
@@ -51,10 +51,25 @@ read the
 or use the
 [transcripts and audio](https://huggingface.co/collections/kayas/numerical-asr-fidelity).
 
-Both are small evaluation studies of speech recognition, with
-AI-assisted implementation, design and drafting. I set the questions
-and made the go/no-go decisions, and for CPI I recorded the 48 test
-clips myself. The reports state who did what.
+Then I came back to the question I started with. When should an AI
+interrupt? [Speaking up in time](https://github.com/kayas881/speaking-up-in-time)
+is a voice tutor that listens to spoken maths. It checks a suspicious
+number again, waits a few seconds so the student can fix it, and then
+says one sentence. On 600 recordings of an AI voice, not live, it
+corrected 115 of 300 wrong solutions in time and raised a false alarm
+on 23 of 300 right ones, by an AI judge’s count. No real student has
+used it. There is a
+[video](https://kayas-portfolio.vercel.app/?project=speaking-up-in-time),
+the [paper](https://github.com/kayas881/speaking-up-in-time/releases/download/v1.0/report.pdf)
+and a [case study](https://kayas-portfolio.vercel.app/?case=speaking-up-in-time).
+
+CPI and Numerical ASR Fidelity are small evaluation studies of speech
+recognition, with AI-assisted implementation, design and drafting. I set
+the questions and made the go/no-go decisions, and for CPI I recorded
+the 48 test clips myself. For the tutor, Claude did most of the work,
+including all of the code and the video. I set the goals and the limits,
+chose between options, approved the protocol before the run, checked the
+sources and read 60 of the corrections. The reports state who did what.
 
 ## A few things you can dig into
 
